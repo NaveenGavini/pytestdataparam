@@ -1,0 +1,16 @@
+{
+    "fruits" : {
+        "apples": 7,
+        "bananas" : 4
+    },
+    "mobiles" : {
+        "iphone" : 30,
+        "samsung" : 20
+    },
+    "tv" : {
+        "sony" : 25,
+        "lg" : 25
+    }
+
+
+}
